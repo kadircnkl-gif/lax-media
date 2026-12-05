@@ -12,6 +12,12 @@ Add video, image/GIF and animated gradient backgrounds, cute characters, effects
 
 </div>
 
+> [!TIP]
+> ### 🛡️ Survives app updates
+> Most theming tools patch the app's files, so every app update wipes your theme and you have to re-apply it or wait for a fix.
+>
+> **Lax Media never touches the app's files.** Your look is layered on top while the app runs, so updates don't remove it and there is nothing to re-install. It even works with the **Microsoft Store version of Spotify**, which file-patching tools can't modify.
+
 ---
 
 ## Features
@@ -54,7 +60,7 @@ Add video, image/GIF and animated gradient backgrounds, cute characters, effects
 No. Lax Media never modifies any app's files. The look is layered on top while the app is running. Click "Remove theme" or restart the app normally and everything goes back to the original.
 
 **Will it break when the apps update?**
-It doesn't patch any files, so it's built to keep working after updates. If something breaks, let us know on the [Issues](https://github.com/kadircnkl-gif/lax-media/issues) page.
+No. Lax Media doesn't patch any files, so an app update has nothing to overwrite and your theme stays. If an update ever changes the app's layout and something looks off, tell us on the [Issues](https://github.com/kadircnkl-gif/lax-media/issues) page and a Lax Media update will fix it. You won't need to reinstall anything.
 
 **Is any of my data sent anywhere?**
 No. No account, no analytics. Your media and settings stay on your PC.
