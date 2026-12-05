@@ -37,7 +37,7 @@ Müzik ve sohbet uygulamalarına video, resim/GIF ve hareketli renk geçişi ark
 
 ### Kurulum
 
-1. [Releases](https://github.com/kadircnkl-gif/lax-media/releases/latest) sayfasından **`Lax Media_0.1.0_x64-setup.exe`** dosyasını indir.
+1. [Releases](https://github.com/kadircnkl-gif/lax-media/releases/latest) sayfasından **`Lax-Media-0.1.0-x64-setup.exe`** dosyasını indir.
 2. Dosyayı çalıştır. Kurulum dilini seç ve adımları takip et. Yönetici izni gerekmez.
 3. Windows **"Windows bilgisayarınızı korudu"** uyarısı gösterirse: **Ek bilgi → Yine de çalıştır**'a tıkla.
    > Uygulama henüz dijital imzalı olmadığı için bu uyarı çıkar. İmzalama ileride eklenecek.
@@ -91,7 +91,7 @@ Spotify desktop (Microsoft Store version included) and Discord desktop.
 
 ### Install
 
-1. Download **`Lax Media_0.1.0_x64-setup.exe`** from [Releases](https://github.com/kadircnkl-gif/lax-media/releases/latest).
+1. Download **`Lax-Media-0.1.0-x64-setup.exe`** from [Releases](https://github.com/kadircnkl-gif/lax-media/releases/latest).
 2. Run it. No admin rights needed.
 3. If Windows shows **"Windows protected your PC"**, click **More info → Run anyway**. The app is not code-signed yet.
 4. Open Lax Media and press **"Launch with Lax"** next to an app. It restarts with Lax attached.
