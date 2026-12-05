@@ -6,7 +6,9 @@
 
 Add video, image/GIF and animated gradient backgrounds, cute characters, effects and your own colors to your music and chat apps.
 
-[**⬇️ Download for Windows (v0.1.0)**](https://github.com/kadircnkl-gif/lax-media/releases/latest)
+[**⬇️ Download for Windows**](https://laxmedia.com.tr/download)
+
+[Website](https://laxmedia.com.tr/download) · [All releases](https://github.com/kadircnkl-gif/lax-media/releases)
 
 </div>
 
@@ -33,7 +35,7 @@ Add video, image/GIF and animated gradient backgrounds, cute characters, effects
 
 ## Installation
 
-1. Download **`Lax-Media-0.1.0-x64-setup.exe`** from the [latest release](https://github.com/kadircnkl-gif/lax-media/releases/latest).
+1. Download the installer from [laxmedia.com.tr/download](https://laxmedia.com.tr/download) or from the [latest release](https://github.com/kadircnkl-gif/lax-media/releases/latest).
 2. Run it and follow the steps. No admin rights needed.
 3. If Windows shows **"Windows protected your PC"**, click **More info → Run anyway**.
    > The app is not code-signed yet, so SmartScreen shows this warning. Code signing is planned.
